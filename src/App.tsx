@@ -14,11 +14,14 @@ import Footer from './components/Footer';
 import { ThemeProvider } from './components/ThemeProvider';
 import CustomCursor from './components/CustomCursor';
 import VideoSection from './components/VideoSection';
+import ScrollProgress from './components/ScrollProgress';
+import ParallaxText from './components/ParallaxText';
 
 export default function App() {
   return (
     <ThemeProvider>
       <div className="min-h-screen bg-bg-base text-text-base selection:bg-primary-500/30">
+        <ScrollProgress />
         <CustomCursor />
         <Navbar />
         <main>
@@ -26,6 +29,7 @@ export default function App() {
           <About />
           <Products />
           <VideoSection />
+          <ParallaxText baseVelocity={2}>Advanced Technology • Trusted by Professionals • Fast Delivery •</ParallaxText>
           <Services />
           <Reviews />
           <Contact />
